@@ -13,18 +13,20 @@ Placeholder | description | value
 
 ## Authentication: get `access_token`
 The API is protected using JWT Bearer Authentication. You need to request an `access_token` before you can call the API.  
-Request Access Token: `POST <BASE-URL-ID>/connect/token`  
-Refresh Access Token: `POST <BASE-URL-ID>/connect/token`  
+* Request Access Token: `POST <BASE-URL-ID>/connect/token`  
+* Refresh Access Token: `POST <BASE-URL-ID>/connect/token`  
 
 ## API endpoints
-### club / Location
-Get locations: `GET <BASE-URL-API>/clubs`  
-Add location: `POST <BASE-URL-API>/clubs/add`  
-Get location: `GET <BASE-URL-API>/club/{club_id}`  
-Edit location: `POST <BASE-URL-API>/club/{club_id}/edit`  
+### Clubs / Locations
+A club is a location within your entire company.
+* Get locations: `GET <BASE-URL-API>/clubs`  
+* Add location: `POST <BASE-URL-API>/clubs/add`  
+* Get location: `GET <BASE-URL-API>/club/{club_id}`  
+* Edit location: `POST <BASE-URL-API>/club/{club_id}/edit`  
 
 ### Members
-Get all members: `POST <BASE-URL-API>/club/{club_id}/members`   
-Add member: `POST <BASE-URL-API>/club/{club_id}/members/add`  
-Get member: `POST <BASE-URL-API>/club/{club_id}/member/{member_id}`  
-Edit member: `POST <BASE-URL-API>/club/{club_id}/member/{member_id}/edit`  
+A member is your customer / visitor of a club
+* Get all members: `POST <BASE-URL-API>/club/{club_id}/members`   
+* Add member: `POST <BASE-URL-API>/club/{club_id}/members/add`  
+* Get member: `POST <BASE-URL-API>/club/{club_id}/member/{member_id}`  
+* Edit member: `POST <BASE-URL-API>/club/{club_id}/member/{member_id}/edit`  
