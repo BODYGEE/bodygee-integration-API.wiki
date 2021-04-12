@@ -1,7 +1,7 @@
 ## General definitions
 Placeholder | description | value
 ------------|-------------|--------
-`BASE-URL-ID` | base URL to create your access_token | https://id.service.bodygee.com  
+`BASE-URL-ID` | base URL to create your access_token | https://identity.service.bodygee.com  
 `BASE-URL-API` | base URL of all API endpoints | https://integration.service.bodygee.com    
 `CLIENT-SECRET` | your company specific secret |   
 
