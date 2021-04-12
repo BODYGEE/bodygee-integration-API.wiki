@@ -16,15 +16,12 @@ The API is protected using JWT Bearer Authentication. You need to request an `ac
 
 ## API endpoints
 ### Clubs / Locations
-A club is a location within your entire company.
-* Get locations: `GET <BASE-URL-API>/clubs`  
-* Add location: `POST <BASE-URL-API>/clubs/add`  
-* Get location: `GET <BASE-URL-API>/club/{club_id}`  
-* Edit location: `POST <BASE-URL-API>/club/{club_id}/edit`  
+A club is a location within your entire company and created by Bodygee.
+* Get locations: `GET <BASE-URL-API>/clubs` 
 
 ### Members
-A member is your customer / visitor of a club
-* Get all members: `POST <BASE-URL-API>/club/{club_id}/members`   
-* Add member: `POST <BASE-URL-API>/club/{club_id}/members/add`  
-* Get member: `POST <BASE-URL-API>/club/{club_id}/member/{member_id}`  
-* Edit member: `POST <BASE-URL-API>/club/{club_id}/member/{member_id}/edit`  
+A member is your client / visitor of your club
+* Get list of members: `POST <BASE-URL-API>/club/{club_id}/members`   
+* Add new member: `POST <BASE-URL-API>/club/{club_id}/members/add`  
+* Get a member: `POST <BASE-URL-API>/club/{club_id}/member/{member_id}`  
+* Edit a member: `POST <BASE-URL-API>/club/{club_id}/member/{member_id}/edit`  
