@@ -2,8 +2,7 @@
 Placeholder | description | value
 ------------|-------------|--------
 `BASE-URL-ID` | base URL to create your access_token | https://id.service.bodygee.com  
-`BASE-URL-API` | base URL of all API endpoints | https://integration.service.bodygee.com  
-`CLIENT-SCOPE` | used to create the `access_token` | `bodygee-integrations offline_access`  
+`BASE-URL-API` | base URL of all API endpoints | https://integration.service.bodygee.com    
 `CLIENT-SECRET` | your company specific secret |   
 
 ## Naming conventions
@@ -13,8 +12,8 @@ Placeholder | description | value
 
 ## Authentication: get `access_token`
 The API is protected using JWT Bearer Authentication. You need to request an `access_token` before you can call the API.  
-* Request Access Token: `POST <BASE-URL-ID>/connect/token`  
-* Refresh Access Token: `POST <BASE-URL-ID>/connect/token`  
+* [Request Access Token](https://github.com/BODYGEE/bodygee-integration-API/wiki/Authorization#request-access-token): `POST <BASE-URL-ID>/connect/token`  
+* [Refresh Access Token](https://github.com/BODYGEE/bodygee-integration-API/wiki/Authorization#refresh-access-token): `POST <BASE-URL-ID>/connect/token`  
 
 ## API endpoints
 ### Clubs / Locations
