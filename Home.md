@@ -6,7 +6,7 @@ Placeholder | description | value
 `CLIENT-SECRET` | your company specific secret |   
 
 ## Naming conventions
-`location`: represents a location of your company     
+`club`: represents a location/gym of your company     
 `coach`: employee / personal trainer who performs the 3D scan  
 `member`: customer of your company who is scanned    
 
