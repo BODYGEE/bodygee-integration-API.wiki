@@ -21,7 +21,7 @@ A club is a location within your entire company and created by Bodygee.
 
 ### Members
 A member is your client / visitor of your club
-* [Get list of members](https://github.com/BODYGEE/bodygee-integration-API/wiki/Members): `POST <BASE-URL-API>/club/{clubId}/members`   
+* [Get list of members](https://github.com/BODYGEE/bodygee-integration-API/wiki/Members): `GET <BASE-URL-API>/club/{clubId}/members`  
 * [Add new member](https://github.com/BODYGEE/bodygee-integration-API/wiki/Members): `POST <BASE-URL-API>/club/{clubId}/members/add`  
 * [Get a member](https://github.com/BODYGEE/bodygee-integration-API/wiki/Members): `GET <BASE-URL-API>/club/{clubId}/member/{memberId}`  
 * [Edit a member](https://github.com/BODYGEE/bodygee-integration-API/wiki/Members): `POST <BASE-URL-API>/club/{clubId}/member/{memberId}/edit`  
