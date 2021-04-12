@@ -5,10 +5,10 @@ Parameter | Values
 ----------|--------------------------  
 **URL**|  `<BASE-URL-ID>/connect/token`  
 **Method**| POST  
-**Header**| `Content-Type: application/x-www-form-urlencoded`  
-. | `Authorization: Basic <CLIENT-SECRET>`  
+**Header** | `Authorization: Basic <CLIENT-SECRET>`  
+. | `Content-Type: application/x-www-form-urlencoded`  
 **Body**| `grant_type: client_credentials`  
-.| `scope: bodygee-integrations offline_access`  
+.| `scope: bodygee-integrations`  
 
 ### Success Responses
 Response Code: `200 OK`
@@ -16,8 +16,7 @@ Response Code: `200 OK`
 {  
     "access_token": "ACCESS-TOKEN",  
     "expires_in": 3600,  
-    "token_type": "Bearer",  
-    "refresh_token": "REFRESH-TOKEN"  
+    "token_type": "Bearer"
 }
 
 ```
@@ -29,3 +28,4 @@ Response Code: `400 Bad Request`
     "error_description": "Invalid password"  
 }  
 ```
+Please check the above listen body parameters.
