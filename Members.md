@@ -20,7 +20,7 @@ Get a list of all members of a club
 ## Request
 Parameter | Values
 ----------|--------------------------  
-**URL**|  `<BASE-URL-API>/club/{clubId}/member`  
+**URL**|  `https://integration.service.bodygee.com/club/{clubId}/member`  
 **Method**| GET  
 **Header**| `Authorization: Bearer <ACCESS-TOKEN>` 
 
@@ -61,13 +61,14 @@ Add new member to a club
 ## Request
 Parameter | Values
 ----------|--------------------------  
-**URL**|  `<BASE-URL-API>/club/{clubId}/member`  
+**URL**|  `https://integration.service.bodygee.com/club/{clubId}/member`  
 **Method**| POST  
 **Header**| `Authorization: Bearer <ACCESS-TOKEN>`  
 
 ## Request body
 ```
 {  
+  "clubId":"ABC",
   "memberId":"M039378",
   "firtsName":"Emma",
   "lastName":"Jenson",
@@ -111,7 +112,7 @@ Get a member
 ## Request
 Parameter | Values
 ----------|--------------------------  
-**URL**|  `<BASE-URL-API>/club/{clubId}/member/{memberId}`  
+**URL**|  `https://integration.service.bodygee.com/club/{clubId}/member/{memberId}`  
 **Method**| GET  
 **Header**| `Authorization: Bearer <ACCESS-TOKEN>`  
 
@@ -148,13 +149,16 @@ Edit a member record.
 ## Request
 Parameter | Values
 ----------|--------------------------  
-**URL**|  `<BASE-URL-API>/club/{clubId}/member/{memberId}`  
+**URL**|  `https://integration.service.bodygee.com/club/{clubId}/member/{memberId}`  
 **Method**| POST  
 **Header**| `Authorization: Bearer <ACCESS-TOKEN>`  
 
 ## Request body
 ```
 {  
+  "bodygeeId":"8929832",
+  "clubId":"ABC",
+  "memberId":"M039378",  
   "firtsName":"Emma",
   "lastName":"Jenson",
   "gender":"female",
@@ -195,7 +199,7 @@ Delete a member record.
 ## Request
 Parameter | Values
 ----------|--------------------------  
-**URL**|  `<BASE-URL-API>/club/{clubId}/member/{memberId}`  
+**URL**|  `https://integration.service.bodygee.com/club/{clubId}/member/{memberId}`  
 **Method**| DELETE  
 **Header**| `Authorization: Bearer <ACCESS-TOKEN>`  
 
