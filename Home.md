@@ -19,3 +19,4 @@ A member is your client / visitor of your club
 * [Add new member](https://github.com/BODYGEE/bodygee-integration-API/wiki/Members): `POST <BASE-URL-API>/club/{clubId}/member`  
 * [Get a member](https://github.com/BODYGEE/bodygee-integration-API/wiki/Members): `GET <BASE-URL-API>/club/{clubId}/member/{memberId}`  
 * [Edit a member](https://github.com/BODYGEE/bodygee-integration-API/wiki/Members): `POST <BASE-URL-API>/club/{clubId}/member/{memberId}`  
+* [Delete a member](https://github.com/BODYGEE/bodygee-integration-API/wiki/Members): `DELETE <BASE-URL-API>/club/{clubId}/member/{memberId}`  
