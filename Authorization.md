@@ -10,8 +10,8 @@ Parameter | Values
 **Body**| `grant_type: client_credentials`  
 .| `scope: bodygee-integrations`  
 
-### Success Responses
-Response Code: `200 OK`
+## Success Responses
+`200 OK`
 ```
 {  
     "access_token": "ACCESS-TOKEN",  
@@ -20,12 +20,11 @@ Response Code: `200 OK`
 }
 
 ```
-### Error Responses
-Response Code: `400 Bad Request`  
+## Error Responses
+`400 Bad Request` => Please check the above listen body parameters
 ```
 {  
     "error": "invalid_grant",  
     "error_description": "Invalid password"  
 }  
 ```
-Please check the above listen body parameters.
