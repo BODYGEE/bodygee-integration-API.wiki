@@ -3,7 +3,7 @@ request new access token by using <CLIENT_SECRET>
 ## Request
 Parameter | Values
 ----------|--------------------------  
-**URL**|  `<BASE-URL-ID>/connect/token`  
+**URL**|  `https://identity.service.bodygee.com/connect/token`  
 **Method**| POST  
 **Header** | `Authorization: Basic <CLIENT-SECRET>`  
 . | `Content-Type: application/x-www-form-urlencoded`  
