@@ -1,14 +1,17 @@
 # Members record
-Parameter | type | optional | Description
-----------|------|----------|----------  
+Parameter | Type | Optional / Editable | Description
+----------|------|-----------------|------------  
 bodygeeId | `int` | read-only | unique id of the member in the Bodygee system (read only)
-clubId | `string` | required | unique id of the club in your company
-memberId | `string` | required | unique id of the member in your company
-firtsName | `string` | required | the first name / prename of the members 
-lastName | `string` | required | the last name / surname of the member
-gender | `enum` | optional | Gender of the member ['male, 'female', 'other']. Recommended because it's used to calculate body composition values.
-dateOfBirth | `string` | optional | Date of birth with format of `YYYY-MM-DD`. Recommended because it's used to calculate body composition values.
-email | `string` | optional | email address of the member. Recommended to enable access to Bodygee Client App.
+clubId | `string` | required, add only | unique id of the club in your company
+memberId | `string` | required, add only | unique id of the member in your company
+firtsName | `string` | required, editable  | the first name / prename of the members 
+lastName | `string` | required, editable  | the last name / surname of the member
+gender | `enum` | optional*, editable  | Gender of the member ['male, 'female', 'other']. 
+dateOfBirth | `string` | optional*, editable  | Date of birth with format of `YYYY-MM-DD`. 
+email | `string` | optional**, editable | email address of the member. 
+
+\* _Required to calculate body composition values._  
+** _Required to enable access to Bodygee Client App._  
 
 ***
 
