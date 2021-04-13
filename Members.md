@@ -1,4 +1,4 @@
-# Members record
+# Member record
 Parameter | Type | Optional / Editable | Description
 ----------|------|-----------------|------------  
 bodygeeId | `int` | read-only | unique id of the member in the Bodygee system (read only)
