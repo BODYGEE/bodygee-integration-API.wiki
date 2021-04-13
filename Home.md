@@ -15,8 +15,8 @@ A club is a location within your entire company and created by Bodygee.
 
 ## Members
 A member is your client / visitor of your club
-* [Get list of members](https://github.com/BODYGEE/bodygee-integration-API/wiki/Members): `GET <BASE-URL-API>/club/{clubId}/member`  
-* [Add new member](https://github.com/BODYGEE/bodygee-integration-API/wiki/Members): `POST <BASE-URL-API>/club/{clubId}/member`  
-* [Get a member](https://github.com/BODYGEE/bodygee-integration-API/wiki/Members): `GET <BASE-URL-API>/club/{clubId}/member/{memberId}`  
-* [Edit a member](https://github.com/BODYGEE/bodygee-integration-API/wiki/Members): `POST <BASE-URL-API>/club/{clubId}/member/{memberId}`  
-* [Delete a member](https://github.com/BODYGEE/bodygee-integration-API/wiki/Members): `DELETE <BASE-URL-API>/club/{clubId}/member/{memberId}`  
+* [Get list of members](https://github.com/BODYGEE/bodygee-integration-API/wiki/Members#get-list-of-members): `GET <BASE-URL-API>/club/{clubId}/member`  
+* [Add new member](https://github.com/BODYGEE/bodygee-integration-API/wiki/Members#add-new-member): `POST <BASE-URL-API>/club/{clubId}/member`  
+* [Get a member](https://github.com/BODYGEE/bodygee-integration-API/wiki/Members#get-a-member): `GET <BASE-URL-API>/club/{clubId}/member/{memberId}`  
+* [Edit a member](https://github.com/BODYGEE/bodygee-integration-API/wiki/Members#edit-a-member): `POST <BASE-URL-API>/club/{clubId}/member/{memberId}`  
+* [Delete a member](https://github.com/BODYGEE/bodygee-integration-API/wiki/Members#delete-a-member): `DELETE <BASE-URL-API>/club/{clubId}/member/{memberId}`  
