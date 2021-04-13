@@ -3,7 +3,7 @@ Get a list of the available clubs.
 ## Request
 Parameter | Values
 ----------|--------------------------  
-**URL**|  `<BASE-URL-API>/clubs`  
+**URL**|  `<BASE-URL-API>/club`  
 **Method**| GET  
 **Header**| `Authorization: Bearer <ACCESS-TOKEN>` 
 
