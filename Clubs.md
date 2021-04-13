@@ -15,7 +15,7 @@ Get a list of the available clubs.
 ## Request
 Parameter | Values
 ----------|--------------------------  
-**URL**|  `<BASE-URL-API>/club`  
+**URL**|  `https://integration.service.bodygee.com/club`  
 **Method**| GET  
 **Header**| `Authorization: Bearer <ACCESS-TOKEN>` 
 
