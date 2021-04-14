@@ -23,5 +23,5 @@ A member is your client / visitor of your club
 
 ## Member Tokens
 Predefined redirect links for each member and temporary tokens
-* [Get Coach App Link](https://github.com/BODYGEE/bodygee-integration-API/wiki/Tokens): `GET <BASE-URL-API>/club/{clubId}/member/{memberId}/token/coach-app`  
-* [Get Client App Token](https://github.com/BODYGEE/bodygee-integration-API/wiki/Tokens): `GET <BASE-URL-API>/club/{clubId}/member/{memberId}/token/client-app`  
+* [Get Coach App Link](https://github.com/BODYGEE/bodygee-integration-API/wiki/Member-Links-and-Tokens#get-coach-app-link): `GET <BASE-URL-API>/club/{clubId}/member/{memberId}/token/coach-app`  
+* [Get Client App Token](https://github.com/BODYGEE/bodygee-integration-API/wiki/Member-Links-and-Tokens#get-client-app-token): `GET <BASE-URL-API>/club/{clubId}/member/{memberId}/token/client-app`  
