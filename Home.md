@@ -20,3 +20,8 @@ A member is your client / visitor of your club
 * [Get a member](https://github.com/BODYGEE/bodygee-integration-API/wiki/Members#get-a-member): `GET <BASE-URL-API>/club/{clubId}/member/{memberId}`  
 * [Edit a member](https://github.com/BODYGEE/bodygee-integration-API/wiki/Members#edit-a-member): `POST <BASE-URL-API>/club/{clubId}/member/{memberId}`  
 * [Delete a member](https://github.com/BODYGEE/bodygee-integration-API/wiki/Members#delete-a-member): `DELETE <BASE-URL-API>/club/{clubId}/member/{memberId}`  
+
+## Member Tokens
+Predefined redirect links for each member and temporary tokens
+* [Get Coach App Link](https://github.com/BODYGEE/bodygee-integration-API/wiki/Tokens): `GET <BASE-URL-API>/club/{clubId}/member/{memberId}/token/coach-app`  
+* [Get Client App Token](https://github.com/BODYGEE/bodygee-integration-API/wiki/Tokens): `GET <BASE-URL-API>/club/{clubId}/member/{memberId}/token/client-app`  
