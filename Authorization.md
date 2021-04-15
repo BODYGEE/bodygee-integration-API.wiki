@@ -5,10 +5,11 @@ Parameter | Values
 ----------|--------------------------  
 **URL**|  `https://identity.service.bodygee.com/connect/token`  
 **Method**| POST  
-**Header** | `Authorization: Basic <CLIENT-SECRET>`  
-. | `Content-Type: application/x-www-form-urlencoded`  
+**Header** | `Content-Type: application/x-www-form-urlencoded`  
 **Body**| `grant_type: client_credentials`  
 .| `scope: bodygee-integrations`  
+.| `client_id: <CLIENT-ID>`  
+.| `client_secret: <CLIENT-SECRET>`  
 
 ## Success Responses
 `200 OK`
