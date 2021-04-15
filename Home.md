@@ -3,7 +3,8 @@ Placeholder | description | value
 ------------|-------------|--------
 `BASE-URL-ID` | base URL to create your access_token | https://identity.service.bodygee.com  
 `BASE-URL-API` | base URL of all API endpoints | https://integration.service.bodygee.com    
-`CLIENT-SECRET` | your company specific secret |   
+`CLIENT-ID` | your company specific id |   
+`CLIENT-SECRET` | your company specific secret key |   
 
 ## Authentication
 The API is protected using JWT Bearer Authentication. You need to request an `access_token` before you can call the API.  
