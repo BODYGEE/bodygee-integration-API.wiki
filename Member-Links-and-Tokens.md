@@ -34,7 +34,7 @@ Parameter | Values
 
 # Get Client App Token
 Redirect your members to Bodygee Client App.  
-Member i s automatically signed in to Bodygee Client.  
+Members are automatically signed in to the Bodygee Client App.  
 ## Request
 Parameter | Values
 ----------|--------------------------  
@@ -63,3 +63,10 @@ Parameter | Values
   "Details": "Detailed description of the error"
 }
 ```
+## How to use
+Within your mobile app call the `link` you receive from the API. Android and iOS automatically redirect to the Bodygee Client App if the app is installed.
+
+If the call fails redirect to the app store:   
+On iOS: `https://apps.apple.com/ch/app/bodygee/id1167474567`  
+On Android: `https://play.google.com/store/apps/details?id=com.bodygee.clientapp`  
+Fallback: `https://client.bodygee.com/`  
