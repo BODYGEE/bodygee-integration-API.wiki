@@ -20,8 +20,7 @@ Parameter | Values
 ```
 ## Error Responses
 `401 Unauthorized` => `ACCESS-TOKEN` is missing or not valid anymore. Please request a new one.  
-
-`400 Bad Request` => Please check error description
+`400 Bad Request`, `404 Not Found` or `422 Unprocessable Entity` => Please check response object
 ```
 {
   "error": NNN,
@@ -54,8 +53,7 @@ Parameter | Values
 ```
 ## Error Responses
 `401 Unauthorized` => `ACCESS-TOKEN` is missing or not valid anymore. Please request a new one.  
-
-`400 Bad Request` => Please check error description
+`400 Bad Request`, `404 Not Found` or `422 Unprocessable Entity` => Please check response object
 ```
 {
   "error": NNN,
