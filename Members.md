@@ -2,13 +2,13 @@
 Parameter | Type | Optional / Editable | Description
 ----------|------|-----------------|------------  
 bodygeeId | `string` | read-only | unique id of the member in the Bodygee system (read only)
-clubId | `string` | required, add only | unique id of the club in your company
+clubId | `string` | required, add only | unique id of the club in your company ()
 memberId | `string` | required, add only | unique id of the member in your company
 firtsName | `string` | required, editable  | the first name / prename of the members 
 lastName | `string` | required, editable  | the last name / surname of the member
 gender | `enum` | optional*, editable  | Gender of the member ['male, 'female', 'other']. 
 dateOfBirth | `string` | optional*, editable  | Date of birth with format of `YYYY-MM-DD`. 
-email | `string` | optional**, editable | email address of the member. 
+email | `string` | optional**, editable | email address of the member.  
 
 \* _Required to calculate body composition values._  
 ** _Required to enable access to Bodygee Client App._  
@@ -27,25 +27,29 @@ Parameter | Values
 ## Success Responses
 `200 OK`
 ```
-[
-  {  
-    "bodygeeId":"8929832"
-    "clubId":"ABC"
-    "memberId":"M039378"
-    "firtsName":"Emma"
-    "lastName":"Jenson"
-    "gender":"female"
-    "dateOfBirth":"1995-04-03"
-    "email":"support@bodygee.com"
-  },
-  ...
-]
+{
+  "totalItems": 9,
+  "page": 1,
+  "totalPages": 1,
+  "results": [
+    {
+      "bodygeeId":"8929832"
+      "clubId":"ABC"
+      "memberId":"M039378"
+      "firtsName":"Emma"
+      "lastName":"Jenson"
+      "gender":"female"
+      "dateOfBirth":"1995-04-03"
+      "email":"support@bodygee.com"
+    },
+    ...
+  ]
+}
 
 ```
 ## Error Responses
 `401 Unauthorized` => `ACCESS-TOKEN` is missing or not valid anymore. Please request a new one.  
-
-`400 Bad Request` => Please check error description
+`400 Bad Request`, `404 Not Found` or `422 Unprocessable Entity` => Please check response object
 ```
 {
   "error": NNN,
@@ -53,6 +57,10 @@ Parameter | Values
   "Details": "Detailed description of the error"
 }
 ```
+## Paging
+Add the parameters `page` and/or `pagesize` to the URL to get more results:  
+`https://integration.service.bodygee.com/club/{clubId}/member?page=3`  
+`https://integration.service.bodygee.com/club/{clubId}/member?page=1&pagesize=30`  
 
 ***
 
@@ -92,11 +100,9 @@ Parameter | Values
   "email":"support@bodygee.com"
 }
 ```
-
 ## Error Responses
 `401 Unauthorized` => `ACCESS-TOKEN` is missing or not valid anymore. Please request a new one.  
-
-`400 Bad Request` => Please check error description
+`400 Bad Request`, `404 Not Found` or `422 Unprocessable Entity` => Please check response object
 ```
 {
   "error": NNN,
@@ -130,11 +136,9 @@ Parameter | Values
   "email":"support@bodygee.com"
 }
 ```
-
 ## Error Responses
 `401 Unauthorized` => `ACCESS-TOKEN` is missing or not valid anymore. Please request a new one.  
-
-`400 Bad Request` => Please check error description
+`400 Bad Request`, `404 Not Found` or `422 Unprocessable Entity` => Please check response object
 ```
 {
   "error": NNN,
@@ -142,6 +146,7 @@ Parameter | Values
   "Details": "Detailed description of the error"
 }
 ```
+
 ***
 
 # Edit a member
@@ -179,11 +184,9 @@ Parameter | Values
   "email":"support@bodygee.com"
 }
 ```
-
 ## Error Responses
 `401 Unauthorized` => `ACCESS-TOKEN` is missing or not valid anymore. Please request a new one.  
-
-`400 Bad Request` => Please check error description
+`400 Bad Request`, `404 Not Found` or `422 Unprocessable Entity` => Please check response object
 ```
 {
   "error": NNN,
@@ -208,8 +211,7 @@ Parameter | Values
 
 ## Error Responses
 `401 Unauthorized` => `ACCESS-TOKEN` is missing or not valid anymore. Please request a new one.  
-
-`400 Bad Request` => Please check error description
+`400 Bad Request`, `404 Not Found` or `422 Unprocessable Entity` => Please check response object
 ```
 {
   "error": NNN,
