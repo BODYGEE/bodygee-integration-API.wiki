@@ -6,9 +6,9 @@ clubId | `string` | required, add only | unique id of the club in your company (
 memberId | `string` | required, add only | unique id of the member in your company
 firtsName | `string` | required, editable  | the first name / prename of the members 
 lastName | `string` | required, editable  | the last name / surname of the member
-gender | `enum` | optional*, editable  | Gender of the member ['male, 'female', 'other']. 
-dateOfBirth | `string` | optional*, editable  | Date of birth with format of `YYYY-MM-DD`. 
-email | `string` | optional**, editable | email address of the member.  
+gender* | `enum` | optional, editable  | Gender of the member ['male, 'female', 'other'].
+dateOfBirth* | `string` | optional, editable  | Date of birth with format of `YYYY-MM-DD`.
+email** | `string` | optional, editable | email address of the member.
 
 \* _Required to calculate body composition values._  
 ** _Required to enable access to Bodygee Client App._  
@@ -65,7 +65,8 @@ Add the parameters `page` and/or `pagesize` to the URL to get more results:
 ***
 
 # Add new member
-Add new member to a club
+Add new member to a club.  
+
 ## Request
 Parameter | Values
 ----------|--------------------------  
