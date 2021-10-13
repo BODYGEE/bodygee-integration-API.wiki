@@ -32,8 +32,9 @@ Parameter | Values
 ***
 
 # Get Client App Token
-Redirect your members to Bodygee Client App.  
-Members are automatically signed in to the Bodygee Client App.  
+If members are added including an email address, then an account for the Bodygee Client App has been automatically created.  
+With this token, your members are redirected to the Bodygee Client App and automatically signed in.  
+
 ## Request
 Parameter | Values
 ----------|--------------------------  
