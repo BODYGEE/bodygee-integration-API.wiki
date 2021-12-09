@@ -48,7 +48,8 @@ Parameter | Values
 {  
   "clubId":"ABC",
   "memberId":"M039378",
-  "link":"bodygee://app/client.bodygee.com?token=XYZ",
+  "link":"https://client.bodygee.com/app?token=XYZ",
+  "linkAlternative":"bodygee://app/client.bodygee.com?token=XYZ",
   "expires":"2021-07-03T08:45:23Z"
 }
 ```
