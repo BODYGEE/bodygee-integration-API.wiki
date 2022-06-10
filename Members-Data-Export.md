@@ -25,7 +25,7 @@ bodyComposition | `List` | read-only  | List of all body composition values [ðŸ›
 ... rmr* | `double` | read-only | Resting Metabolic Rate
 ... whr | `double` | read-only | Waist-hip ratio
 
-\* _Some calculated values may change when the member's profile is changed (weight, gender, age, height)._  
+\* _Some values may change when the member's profile is changed (weight, gender, age, height)._  
 
 ***
 
