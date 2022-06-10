@@ -9,7 +9,7 @@ lastName | `string` | required, editable  | the last name / surname of the membe
 gender* | `enum` | optional, editable  | Gender of the member ['male, 'female', 'other'].
 dateOfBirth* | `string` | optional, editable  | Date of birth with format of `YYYY-MM-DD`.
 email** | `string` | optional, editable | email address of the member.
-size* | `double` | optional, editable | Height of member [cm]. This will be automatically measured by 3d body scan.
+size* | `int` | optional, editable | Height of member [cm]. This will be automatically measured by 3d body scan.
 
 \* _Required to calculate body composition values._  
 ** _Required to enable access to Bodygee Client App._  
