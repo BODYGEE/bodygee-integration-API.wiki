@@ -1,9 +1,9 @@
 # Member Data Record
 Parameter | Type | Optional / Editable | Description
 ----------|------|-----------------|------------  
-avatarId | `string` | read-only | unique id of the 3D avatar in the Bodygee system (read only)
-scanDate | `string` | read-only  | date/time of the scan. Format: `2021-07-23T11:39:47Z`
-modified* | `string` | read-only  | date/time of last change. Format: `2021-07-23T11:39:47Z`
+avatarId | `string` | read-only | Unique id of the 3D avatar in the Bodygee system
+scanDate | `string` | read-only  | Date/time of the scan. Format: `2021-07-23T11:39:47Z`
+modified* | `string` | read-only  | Date/time of last change. Format: `2021-07-23T11:39:47Z`
 circumference | `List` | read-only  | List with all circumference measurements
 ... chest | `double` | read-only | Chest circumference [cm]
 ... waist | `double` | read-only | Waist circumference [cm]
