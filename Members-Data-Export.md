@@ -3,7 +3,7 @@ Parameter | Type | Optional / Editable | Description
 ----------|------|-----------------|------------  
 avatarId | `string` | read-only | unique id of the 3D avatar in the Bodygee system (read only)
 scanDate | `string` | read-only  | date/time of the scan. Format: `2021-07-23T11:39:47Z`
-modified | `string` | read-only  | date/time of last change. Format: `2021-07-23T11:39:47Z`
+modified* | `string` | read-only  | date/time of last change. Format: `2021-07-23T11:39:47Z`
 circumference | `List` | read-only  | List with all circumference measurements
 ... chest | `double` | read-only | Chest circumference [cm]
 ... waist | `double` | read-only | Waist circumference [cm]
@@ -16,16 +16,16 @@ circumference | `List` | read-only  | List with all circumference measurements
 ... calfLeft | `double` | read-only | Left calf circumference [cm]
 ... calfRight | `double` | read-only | Right calf circumference [cm]
 bodyComposition | `List` | read-only  | List of all body composition values [🛈](https://support.bodygee.com/hc/en-us/articles/360002325337)
-... weight | `double` | read-only | Weight [kg]
-... bodyfat | `double` | read-only | Relative body fat [%]
-... bodyfatKg | `double` | read-only | Absolute body fat [kg]
-... leanMass | `double` | read-only | Relative lean mass [%]
-... leanMassKg | `double` | read-only | Absolute lean mass [kg]
-... bmi | `double` | read-only | Body mass index
-... rmr | `double` | read-only | Resting Metabolic Rate
+... weight* | `double` | read-only | Weight [kg]
+... bodyfat* | `double` | read-only | Relative body fat [%]
+... bodyfatKg* | `double` | read-only | Absolute body fat [kg]
+... leanMass* | `double` | read-only | Relative lean mass [%]
+... leanMassKg* | `double` | read-only | Absolute lean mass [kg]
+... bmi* | `double` | read-only | Body mass index
+... rmr* | `double` | read-only | Resting Metabolic Rate
 ... whr | `double` | read-only | Waist-hip ratio
 
-
+\* _Some calculated values may change when the member's profile is changed (weight, gender, age, height)._  
 
 ***
 
