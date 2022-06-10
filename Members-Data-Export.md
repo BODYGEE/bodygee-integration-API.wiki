@@ -21,8 +21,8 @@ bodyComposition | `List` | read-only  | List of all body composition values [ðŸ›
 ... bodyfatKg* | `double` | read-only | Absolute body fat [kg]
 ... leanMass* | `double` | read-only | Relative lean mass [%]
 ... leanMassKg* | `double` | read-only | Absolute lean mass [kg]
-... bmi* | `double` | read-only | Body mass index
-... rmr* | `double` | read-only | Resting Metabolic Rate
+... bmi* | `double` | read-only | Body mass index [kg/mÂ²]
+... rmr* | `double` | read-only | Resting Metabolic Rate [kcal]
 ... whr | `double` | read-only | Waist-hip ratio
 
 \* _Some values may change when the member's profile is changed (weight, gender, age, height)._  
