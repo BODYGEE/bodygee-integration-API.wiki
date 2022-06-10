@@ -82,3 +82,37 @@ Parameter | Values
   "Name": "Name of the error",
   "Details": "Detailed description of the error"
 }
+```
+### Missing data
+```
+[
+  {
+    "avatarId": "0000011269",
+    "scanDate": "2020-12-01T00:00:00Z",
+    "modified": "2021-07-23T11:39:47Z",
+    "circumference": {
+      "chest": 95.5,
+      "waist": null,
+      "belly": null,
+      "hip": null
+    },
+    "bodyComposition": {
+      "weight": null,
+      "bodyfat": 24.0,
+      "bodyfatKg": null,
+      "leanMass": 76.0,
+      "leanMassKg": null,
+      "bmi": 21.7,
+      "rmr": 1311,
+      "whr": 0.77
+    }
+  }
+]
+
+```
+If individual values are not present (`null`), then this can have the following reasons:  
+a) Circumferences are missing, because 3D body scan does not meet Bodygee quality criteria. [Please read here how to avoid this mistake](https://support.bodygee.com/hc/en-us/articles/360016626737)  
+c) 3D body scan does not contain weight measurement  
+b) Important information from member's profile are missing like gender, date of birth or size  
+
+Open Bodygee Coach App to get more detailed information.
