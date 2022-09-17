@@ -41,37 +41,41 @@ Parameter | Values
 ## Success Responses
 `200 OK`
 ```
-[
-  {
-    "avatarId": "0000011269",
-    "scanDate": "2020-12-01T00:00:00Z",
-    "modified": "2021-07-23T11:39:47Z",
-    "circumference": {
-      "chest": 95.5,
-      "waist": 73.5,
-      "belly": 76.0,
-      "hip": 95.0,
-      "upperArmLeft": 28.0,
-      "upperArmRight": 29.5,
-      "thighLeft": 55.5,
-      "thighRight": 55.0,
-      "calfLeft": 35.0,
-      "calfRight": 35.0
+{
+  "totalItems": 9,
+  "page": 1,
+  "totalPages": 1,
+  "results": [
+    {
+      "avatarId": "0000011269",
+      "scanDate": "2020-12-01T00:00:00Z",
+      "modified": "2021-07-23T11:39:47Z",
+      "circumference": {
+        "chest": 95.5,
+        "waist": 73.5,
+        "belly": 76.0,
+        "hip": 95.0,
+        "upperArmLeft": 28.0,
+        "upperArmRight": 29.5,
+        "thighLeft": 55.5,
+        "thighRight": 55.0,
+        "calfLeft": 35.0,
+        "calfRight": 35.0
+      },
+      "bodyComposition": {
+        "weight": 57.7,
+        "bodyfat": 24.0,
+        "bodyfatKg": 13.8,
+        "leanMass": 76.0,
+        "leanMassKg": 43.9,
+        "bmi": 21.7,
+        "rmr": 1311,
+        "whr": 0.77
+      }
     },
-    "bodyComposition": {
-      "weight": 57.7,
-      "bodyfat": 24.0,
-      "bodyfatKg": 13.8,
-      "leanMass": 76.0,
-      "leanMassKg": 43.9,
-      "bmi": 21.7,
-      "rmr": 1311,
-      "whr": 0.77
-    }
-  },
-  ...
-]
-
+    ...
+  ]
+}
 ```
 ## Error Responses
 `401 Unauthorized` => `ACCESS-TOKEN` is missing or not valid anymore. Please request a new one.  
@@ -83,7 +87,12 @@ Parameter | Values
   "Details": "Detailed description of the error"
 }
 ```
-### Missing data
+## Paging
+Add the parameters `page` and/or `pageSize` to the URL to get more results:  
+`https://integration.service.bodygee.com/club/{clubId}/member/{memberId}/data?page=3`  
+`https://integration.service.bodygee.com/club/{clubId}/member/{memberId}/data?page=1&pagesize=30`  
+
+## Missing data
 ```
 [
   {
