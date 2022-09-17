@@ -1,6 +1,7 @@
 # Member Data Record
 Parameter | Type | Optional / Editable | Description
 ----------|------|-----------------|------------  
+memberId | `string` | read-only | unique id of the member in your company
 avatarId | `string` | read-only | Unique id of the 3D avatar in the Bodygee system
 scanDate | `string` | read-only  | Date/time of the scan. Format: `2021-07-23T11:39:47Z`
 modified* | `string` | read-only  | Date/time of last change. Format: `2021-07-23T11:39:47Z`
@@ -47,7 +48,8 @@ Parameter | Values
   "totalPages": 1,
   "results": [
     {
-      "avatarId": "0000011269",
+      "memberId": "M039378",
+      "avatarId": "11269",
       "scanDate": "2020-12-01T00:00:00Z",
       "modified": "2021-07-23T11:39:47Z",
       "circumference": {
