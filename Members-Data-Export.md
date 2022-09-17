@@ -79,6 +79,12 @@ Parameter | Values
   ]
 }
 ```
+
+## Paging
+Add the parameters `page` and/or `pageSize` to the URL to get more results:  
+`https://integration.service.bodygee.com/club/{clubId}/member/{memberId}/data?page=3`  
+`https://integration.service.bodygee.com/club/{clubId}/member/{memberId}/data?page=1&pagesize=30`  
+
 ## Error Responses
 `401 Unauthorized` => `ACCESS-TOKEN` is missing or not valid anymore. Please request a new one.  
 `400 Bad Request`, `404 Not Found` or `422 Unprocessable Entity` => Please check response object
@@ -89,10 +95,6 @@ Parameter | Values
   "Details": "Detailed description of the error"
 }
 ```
-## Paging
-Add the parameters `page` and/or `pageSize` to the URL to get more results:  
-`https://integration.service.bodygee.com/club/{clubId}/member/{memberId}/data?page=3`  
-`https://integration.service.bodygee.com/club/{clubId}/member/{memberId}/data?page=1&pagesize=30`  
 
 ## Missing data
 ```
