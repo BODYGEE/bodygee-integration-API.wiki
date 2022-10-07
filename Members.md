@@ -4,7 +4,7 @@ Parameter | Type | Optional / Editable | Description
 bodygeeId | `string` | read-only | unique id of the member in the Bodygee system (read only)
 clubId | `string` | required, add only | unique id of the club in your company ()
 memberId | `string` | required, add only | unique id of the member in your company
-firtsName | `string` | required, editable  | the first name / prename of the members 
+firstName | `string` | required, editable  | the first name / prename of the members 
 lastName | `string` | required, editable  | the last name / surname of the member
 gender* | `enum` | optional, editable  | Gender of the member ['male, 'female', 'other'].
 dateOfBirth* | `string` | optional, editable  | Date of birth with format of `YYYY-MM-DD`.
@@ -37,7 +37,7 @@ Parameter | Values
       "bodygeeId":"8929832"
       "clubId":"ABC"
       "memberId":"M039378"
-      "firtsName":"Emma"
+      "firstName":"Emma"
       "lastName":"Jenson"
       "gender":"female"
       "dateOfBirth":"1995-04-03"
@@ -81,7 +81,7 @@ Parameter | Values
 {  
   "clubId":"ABC",
   "memberId":"M039378",
-  "firtsName":"Emma",
+  "firstName":"Emma",
   "lastName":"Jenson",
   "gender":"female",
   "dateOfBirth":"1995-04-03",
@@ -96,7 +96,7 @@ Parameter | Values
   "bodygeeId":"8929832",
   "clubId":"ABC",
   "memberId":"M039378",
-  "firtsName":"Emma",
+  "firstName":"Emma",
   "lastName":"Jenson",
   "gender":"female",
   "dateOfBirth":"1995-04-03",
@@ -132,7 +132,7 @@ Parameter | Values
   "bodygeeId":"8929832",
   "clubId":"ABC",
   "memberId":"M039378",
-  "firtsName":"Emma",
+  "firstName":"Emma",
   "lastName":"Jenson",
   "gender":"female",
   "dateOfBirth":"1995-04-03",
@@ -168,7 +168,7 @@ Parameter | Values
   "bodygeeId":"8929832",
   "clubId":"ABC",
   "memberId":"M039378",  
-  "firtsName":"Emma",
+  "firstName":"Emma",
   "lastName":"Jenson",
   "gender":"female",
   "dateOfBirth":"1995-04-03",
@@ -181,7 +181,7 @@ Parameter | Values
   "bodygeeId":"8929832",
   "clubId":"ABC",
   "memberId":"M039378",
-  "firtsName":"Emma",
+  "firstName":"Emma",
   "lastName":"Jenson",
   "gender":"female",
   "dateOfBirth":"1995-04-03",
