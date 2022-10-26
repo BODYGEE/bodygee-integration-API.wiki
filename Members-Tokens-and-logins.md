@@ -81,7 +81,7 @@ With this link, your members are redirected to the Bodygee 3D Viewer and automat
 ## Request
 Parameter | Values
 ----------|--------------------------  
-**URL**|  `https://integration.service.bodygee.com/club/{clubId}/member/{memberId}/token/client-3dviewer`  
+**URL**|  `https://integration.service.bodygee.com/club/{clubId}/member/{memberId}/token/3dviewer`  
 **Method**| GET  
 **Header**| `Authorization: Bearer <ACCESS-TOKEN>` 
 
