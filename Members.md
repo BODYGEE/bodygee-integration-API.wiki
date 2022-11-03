@@ -2,7 +2,7 @@
 Parameter | Type | Optional / Editable | Description
 ----------|------|-----------------|------------  
 bodygeeId | `string` | read-only | unique id of the member in the Bodygee system (read only)
-clubId | `string` | required, add only | unique id of the club in your company ()
+clubId | `string` | required, add only | unique id of the club in your company (read only)
 memberId | `string` | required, add only | unique id of the member in your company
 firstName | `string` | required, editable  | the first name / prename of the members 
 lastName | `string` | required, editable  | the last name / surname of the member
