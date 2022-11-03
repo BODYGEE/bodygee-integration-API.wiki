@@ -91,7 +91,7 @@ Parameter | Values
 {  
   "clubId":"ABC",
   "memberId":"M039378",
-  "link":"https://view.bodygee.com/login/token=XYZ",
+  "link":"https://view.bodygee.com/viewer?token=XYZ",
   "expires":"2021-07-03T08:45:23Z"
 }
 ```
