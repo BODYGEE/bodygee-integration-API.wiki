@@ -1,15 +1,15 @@
 # Member record
-Parameter | Type | Optional / Editable | Description
-----------|------|-----------------|------------  
-bodygeeId | `string` | read-only | unique id of the member in the Bodygee system (read only)
-clubId | `string` | required, add only | unique id of the club in your company (read only)
-memberId | `string` | required, add only | unique id of the member in your company
-firstName | `string` | required, editable  | the first name / prename of the members 
-lastName | `string` | required, editable  | the last name / surname of the member
-gender* | `enum` | optional, editable  | gender of the member ['male, 'female', 'other'].
-dateOfBirth* | `string` | optional, editable  | date of birth with format of `YYYY-MM-DD`.
-email** | `string` | optional**, editable | unique email address of the member in the Bodygee system 
-size* | `int` | optional, editable | Height of member [cm]. This will be automatically measured by 3d body scan.
+Parameter | Type | Optional | Editable | Description
+----------|------|----------|----------|------------  
+bodygeeId | `string` | given | read-only | unique id of the member in the Bodygee system (read only)
+clubId | `string` | required | add only | unique id of the club in your company (read only)
+memberId | `string` | required | add only | unique id of the member in your company
+firstName | `string` | required | editable  | the first name / prename of the members 
+lastName | `string` | required | editable  | the last name / surname of the member
+gender* | `enum` | optional* | editable  | gender of the member ['male, 'female', 'other']
+dateOfBirth* | `string` | optional* | editable  | date of birth with format of `YYYY-MM-DD`
+email** | `string` | optional** | editable | unique email address of the member in the Bodygee system 
+size* | `int` | optional* | editable | Height of member [cm]. This will be automatically measured by 3d body scan.
 
 \* _Required to calculate body composition values._  
 ** _Required to enable access to Bodygee Client App and/or 3D Viewer._  
