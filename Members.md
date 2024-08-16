@@ -85,7 +85,8 @@ Parameter | Values
   "lastName":"Jenson",
   "gender":"female",
   "dateOfBirth":"1995-04-03",
-  "email":"support@bodygee.com"
+  "email":"support@bodygee.com",
+  "sendMailOn1stScan": true
 }
 ```
 
