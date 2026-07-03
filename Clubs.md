@@ -1,44 +1,62 @@
-# Club record
-Parameter | Type | Optional / Editable | Description
-----------|------|-----------------|------------  
-bodygeeId | `int` | read-only | unique id of the club in the Bodygee system
-clubId | `string` | required, read-only | unique id of the club in your company
-clubName | `string` | required, editable  | informational name of the club
+# Clubs
 
-\* _Required to calculate body composition values._  
-** _Required to enable access to Bodygee Client App._  
+A **club** is a location within your company. Members always belong to a club. Use the `ClubId` values returned here as the `{clubId}` path segment in the [Members](Members) and [Members Data Export](Members-Data-Export) endpoints.
 
-***
+> Clubs are **read-only** through this API. They are configured as part of your Bodygee subscription.
 
-# Get list of clubs
-Get a list of the available clubs.  
-## Request
-Parameter | Values
-----------|--------------------------  
-**URL**|  `https://integration.service.bodygee.com/club`  
-**Method**| GET  
-**Header**| `Authorization: Bearer <ACCESS-TOKEN>` 
+## Club object
 
-## Success Responses
-`200 OK`
+| Field | Type | Description |
+|---|---|---|
+| `Id` | int | Unique numeric id of the club in the Bodygee system (read-only) |
+| `ClubId` | string | Your company-specific club id — use this in URLs |
+| `ClubName` | string | Informational name of the club |
+
+## Get list of clubs
+
+| | |
+|---|---|
+| **URL** | `<BASE-URL-API>/club` |
+| **Method** | `GET` |
+| **Header** | `Authorization: Bearer <ACCESS-TOKEN>` |
+
+### Example
+
+```bash
+curl "https://integration.service.bodygee.com/club" \
+  -H "Authorization: Bearer YOUR_ACCESS_TOKEN"
 ```
+
+### Success — `200 OK`
+
+Returns a **plain JSON array** (this endpoint is *not* paged):
+
+```json
 [
-  {  
-    "id": 1092,  
-    "clubId": "AAA",  
-    "clubName": "Name of the club",
-  },
-  ...
+  { "Id": 1092, "ClubId": "AAA", "ClubName": "Downtown Studio" },
+  { "Id": 1093, "ClubId": "BBB", "ClubName": "Airport Branch" }
 ]
+```
 
+## Get a single club
+
+| | |
+|---|---|
+| **URL** | `<BASE-URL-API>/club/{clubId}` |
+| **Method** | `GET` |
+| **Header** | `Authorization: Bearer <ACCESS-TOKEN>` |
+
+### Success — `200 OK`
+
+```json
+{ "Id": 1092, "ClubId": "AAA", "ClubName": "Downtown Studio" }
 ```
-## Error Responses
-`401 Unauthorized` => `ACCESS-TOKEN` is missing or not valid anymore. Please request a new one.  
-`400 Bad Request`, `404 Not Found` or `422 Unprocessable Entity` => Please check response object
-```
-{
-  "error": NNN,
-  "Name": "Name of the error",
-  "Details": "Detailed description of the error"
-}
-```
+
+### Errors
+
+| Status | When |
+|---|---|
+| `401 Unauthorized` | Token missing / expired |
+| `404 Not Found` | `ClubId` does not exist in your company |
+
+See [Conventions & Errors](Conventions-and-Errors) for the error body shape.

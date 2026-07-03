@@ -1,31 +1,33 @@
-## General definitions
-Placeholder | description | value
-------------|-------------|--------
-`BASE-URL-ID` | base URL to create your access_token | https://identity.service.bodygee.com  
-`BASE-URL-API` | base URL of all API endpoints | https://integration.service.bodygee.com    
-`CLIENT-ID` | your company specific id |   
-`CLIENT-SECRET` | your company specific secret key |   
+# Bodygee Integration API
 
-## Authentication
-The API is protected using JWT Bearer Authentication. You need to request an `access_token` before you can call the API.  
-* [Request Access Token](https://github.com/BODYGEE/bodygee-integration-API/wiki/Authorization): `POST <BASE-URL-ID>/connect/token`  
+The Bodygee Integration API lets your systems synchronise members, read body-measurement data, and open the Bodygee apps for a member on their behalf.
 
-## Club
-A club is a location within your entire company and created by Bodygee.
-* [Get list of clubs](https://github.com/BODYGEE/bodygee-integration-API/wiki/Clubs): `GET <BASE-URL-API>/club` 
+> Using this API requires working knowledge of REST and OAuth2 client-credentials. A valid `CLIENT-ID` / `CLIENT-SECRET` pair is issued with your subscription. Contact us at https://bodygee.com to request one.
 
-## Member Synchronisation
-A member is your client / visitor of your club
-* [Get list of members](https://github.com/BODYGEE/bodygee-integration-API/wiki/Members#get-list-of-members): `GET <BASE-URL-API>/club/{clubId}/member`  
-* [Add new member](https://github.com/BODYGEE/bodygee-integration-API/wiki/Members#add-new-member): `POST <BASE-URL-API>/club/{clubId}/member`  
-* [Get a member](https://github.com/BODYGEE/bodygee-integration-API/wiki/Members#get-a-member): `GET <BASE-URL-API>/club/{clubId}/member/{memberId}`  
-* [Edit a member](https://github.com/BODYGEE/bodygee-integration-API/wiki/Members#edit-a-member): `POST <BASE-URL-API>/club/{clubId}/member/{memberId}`  
-* [Delete a member](https://github.com/BODYGEE/bodygee-integration-API/wiki/Members#delete-a-member): `DELETE <BASE-URL-API>/club/{clubId}/member/{memberId}`  
+## General Definitions
 
-## Member Data Export
-* [Get member data](https://github.com/BODYGEE/bodygee-integration-API/wiki/Members-Data-Export#get-member-data): `GET <BASE-URL-API>/club/{clubId}/member/{memberId}/data`  
+| Placeholder | Description | Value |
+|---|---|---|
+| `BASE-URL-ID` | Base URL used to create your `access_token` | `https://identity.service.bodygee.com` |
+| `BASE-URL-API` | Base URL of all API endpoints | `https://integration.service.bodygee.com` |
+| `CLIENT-ID` | Your company-specific client id | *(issued to you)* |
+| `CLIENT-SECRET` | Your company-specific secret key | *(issued to you)* |
 
-## Member Tokens and logins
-Predefined redirect links for each member and temporary tokens
-* [Get Coach App Link](https://github.com/BODYGEE/bodygee-integration-API/wiki/Members-Tokens-and-logins#get-coach-app-link): `GET <BASE-URL-API>/club/{clubId}/member/{memberId}/token/coach-app`  
-* [Get Client App Token](https://github.com/BODYGEE/bodygee-integration-API/wiki/Members-Tokens-and-logins#get-client-app-token): `GET <BASE-URL-API>/club/{clubId}/member/{memberId}/token/client-app`  
+## Contents
+
+1. [Authorization](Authorization) — obtain an `access_token`
+2. [Clubs](Clubs) — list the clubs (locations) in your company
+3. [Members](Members) — list, add, get, edit, delete members
+4. [Members Data Export](Members-Data-Export) — read a member's scan measurements
+5. [Members Tokens and logins](Members-Tokens-and-logins) — Coach App link, Client App token, 3D Viewer token
+6. [Conventions & Errors](Conventions-and-Errors) — JSON casing, paging, rate limits, error codes
+
+## Conventions at a glance
+
+- **Authentication:** every endpoint (except the health-check root `GET /`) requires the header `Authorization: Bearer <ACCESS-TOKEN>`. See [Authorization](Authorization).
+- **JSON casing:** request and response bodies use **PascalCase** property names (`BodygeeId`, `FirstName`, `ScanDate`). This is not camelCase.
+- **Dates:** all date-times are UTC, ISO-8601 (e.g. `2021-07-23T11:39:47Z`). `DateOfBirth` is a date only, `YYYY-MM-DD`.
+- **Paging:** list endpoints return a paged envelope and accept `page` / `pagesize` query parameters. Defaults: `page=1`, `pagesize=99`.
+- **Rate limits:** 600 requests/minute and 9,600 requests/hour per client. See [Conventions & Errors](Conventions-and-Errors).
+
+See [Conventions & Errors](Conventions-and-Errors) for the full detail on all of the above.
